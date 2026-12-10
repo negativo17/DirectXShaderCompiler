@@ -4,16 +4,16 @@
 %global commit1 980971e835876dc0cde415e8f9bc646e64667bf7
 %global shortcommit1 %(c=%{commit1}; echo ${c:0:7})
 # external/SPIRV-Headers
-%global commit2 496543121ce6419f23d6fa5d7194ba66c36212d2
+%global commit2 fb1379425b16e58dcbdda7be0f8604a7f5cdce78
 %global shortcommit2 %(c=%{commit2}; echo ${c:0:7})
 # external/SPIRV-Tools
-%global commit3 ef96ed763b43b59b33b31b362f09a02b729fa1c9
+%global commit3 340b4c41f92610d914abbf3754ba2354856a580f
 %global shortcommit3 %(c=%{commit3}; echo ${c:0:7})
 
 %global _warning_options -Wall -Werror=format-security -Wno-error=restrict
 
 Name:           DirectXShaderCompiler
-Version:        1.9.2609
+Version:        1.10.2611
 Release:        1%{?dist}
 Summary:        DirectX Shader Compiler
 License:        NCSA
@@ -87,6 +87,9 @@ install -m644 include/dxc/*.h \
 %{_libdir}/libdxclib.a
 
 %changelog
+* Thu Dec 10 2026 Simone Caronni <negativo17@gmail.com> - 1.10.2611-1
+- Update to version 1.10.2611 (November 2026).
+
 * Fri Oct 09 2026 Simone Caronni <negativo17@gmail.com> - 1.9.2609-1
 - Update to version 1.9.2609 (September 2026).
 - Drop backward compatibility tests patch, upstream downloads releases only on
